@@ -1,0 +1,7 @@
+node_modules/
+
+# Optional: common ignores
+.DS_Store
+dist/
+build/
+.env
